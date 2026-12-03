@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emma & Pa Omar — Mariage</title>
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Configuration de Tailwind aux nouvelles couleurs (Blanc, Bleu Ciel, Doré) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sky: {
+                            50: '#f0f5fa',
+                            100: '#e1ecf5',
+                            500: '#739bb8',
+                            600: '#527c9e',
+                            700: '#416380',
+                            800: '#324e66'
+                        },
+                        cream: {
+                            50: '#fcfbf7',
+                            100: '#f7f4eb',
+                            200: '#eee8d5',
+                            300: '#e2d7ba'
+                        },
+                        gold: {
+                            400: '#e5c158',
+                            500: '#D4AF37',
+                            600: '#b08f25'
+                        },
+                        charcoal: '#2c302e'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(44, 48, 46, 0.4), rgba(44, 48, 46, 0.45)), url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-cream-50 text-charcoal antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- NAVIGATION BAR -->
+    <header id="header"
+        class="fixed w-full top-0 z-50 transition-all duration-300 bg-cream-50/90 backdrop-blur-md border-b border-cream-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#hero" class="font-serif text-2xl sm:text-3xl font-semibold tracking-wider text-sky-800">
+                    Emma <span class="text-gold-500 font-light">&amp;</span> Pa Omar
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-widest uppercase">
+                    <a href="#histoire" class="text-charcoal hover:text-sky-600 transition">Notre Histoire</a>
+                    <a href="#programme" class="text-charcoal hover:text-sky-600 transition">Programme</a>
+                    <a href="#infos" class="text-charcoal hover:text-sky-600 transition">Infos Pratiques</a>
+                    <a href="#cagnotte" class="text-charcoal hover:text-sky-600 transition">Cagnotte</a>
+                    <a href="#rsvp" class="text-gold-600 hover:text-gold-500 font-semibold transition">RSVP</a>
+                </nav>
+
+                <!-- Mobile menu button -->
+                <button id="mobile-menu-btn" type="button" class="md:hidden text-charcoal focus:outline-none p-2"
+                    aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu"
+            class="hidden md:hidden bg-cream-50 border-b border-cream-200 px-4 pt-2 pb-6 space-y-4 text-center">
+            <a href="#histoire"
+                class="block py-2 text-charcoal hover:text-sky-600 uppercase tracking-widest text-sm">Notre Histoire</a>
+            <a href="#programme"
+                class="block py-2 text-charcoal hover:text-sky-600 uppercase tracking-widest text-sm">Programme</a>
+            <a href="#infos" class="block py-2 text-charcoal hover:text-sky-600 uppercase tracking-widest text-sm">Infos
+                Pratiques</a>
+            <a href="#cagnotte"
+                class="block py-2 text-charcoal hover:text-sky-600 uppercase tracking-widest text-sm">Cagnotte</a>
+            <a href="#rsvp" class="block py-2 text-gold-600 font-semibold uppercase tracking-widest text-sm">RSVP</a>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO HEADER -->
+    <section id="hero"
+        class="hero-bg min-h-screen flex items-center justify-center pt-20 px-4 text-center text-white relative">
+        <div class="max-w-3xl mx-auto z-10 space-y-6">
+            <p class="uppercase tracking-widest text-sm sm:text-base text-cream-200 font-light">Nous allons nous dire
+                OUI !</p>
+            <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-normal leading-tight">
+                Emma <span class="font-serif italic text-gold-400 font-light">&amp;</span> Pa Omar
+            </h1>
+            <p class="font-serif text-xl sm:text-2xl text-cream-100 italic">
+                23 Janvier 2027 • Grenoble, France
+            </p>
+
+            <div class="w-16 h-0.5 bg-gold-400 mx-auto my-6"></div>
+
+            <!-- COMPTE À REBOURS -->
+            <div class="py-4">
+                <p class="text-xs uppercase tracking-widest text-cream-200 mb-4">Le grand jour approche</p>
+                <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto">
+                    <div class="bg-black/30 backdrop-blur-sm p-3 rounded-lg border border-white/10">
+                        <span id="days"
+                            class="block font-serif text-2xl sm:text-4xl font-semibold text-gold-400">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-wider text-cream-100">Jours</span>
+                    </div>
+                    <div class="bg-black/30 backdrop-blur-sm p-3 rounded-lg border border-white/10">
+                        <span id="hours"
+                            class="block font-serif text-2xl sm:text-4xl font-semibold text-gold-400">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-wider text-cream-100">Heures</span>
+                    </div>
+                    <div class="bg-black/30 backdrop-blur-sm p-3 rounded-lg border border-white/10">
+                        <span id="minutes"
+                            class="block font-serif text-2xl sm:text-4xl font-semibold text-gold-400">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-wider text-cream-100">Min</span>
+                    </div>
+                    <div class="bg-black/30 backdrop-blur-sm p-3 rounded-lg border border-white/10">
+                        <span id="seconds"
+                            class="block font-serif text-2xl sm:text-4xl font-semibold text-gold-400">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-wider text-cream-100">Sec</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6">
+                <a href="#rsvp"
+                    class="inline-block bg-gold-500 hover:bg-gold-600 text-charcoal font-semibold uppercase tracking-widest text-xs py-4 px-8 rounded-full transition transform hover:scale-105 shadow-lg">
+                    Confirmer ma présence
+                </a>
+            </div>
+        </div>
+
+        <!-- Flèche bas -->
+        <a href="#histoire"
+            class="absolute bottom-8 left-1/2 -translate-x-1/2 text-cream-200 hover:text-white transition animate-bounce">
+            <i class="fa-solid fa-chevron-down text-xl"></i>
+        </a>
+    </section>
+
+    <!-- SECTION 2: NOTRE HISTOIRE / LE MOT DES MARIÉS -->
+    <section id="histoire" class="py-20 sm:py-28 px-4 bg-cream-50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16 space-y-3">
+                <span class="text-gold-600 font-serif italic text-xl">Bienvenue</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-sky-800">Notre Histoire</h2>
+                <div class="w-12 h-0.5 bg-gold-500 mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="aspect-4/5 rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                        <img src="img/img_a.JPG" alt="Emma et Pa omar" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-sky-100 rounded-full -z-10 hidden sm:block">
+                    </div>
+                    <div
+                        class="absolute -top-6 -left-6 w-24 h-24 border-2 border-gold-400 rounded-full -z-10 hidden sm:block">
+                    </div>
+                </div>
+
+                <div class="space-y-6 text-charcoal/80 leading-relaxed font-light text-base sm:text-lg">
+                    <h3 class="font-serif text-2xl text-sky-800 italic">"Certaines histoires d'amour s'écrivent avec
+                        évidence..."</h3>
+                    <p>
+                        Après trois belles années de complicité, d'aventures partagées et de rires incalculables, nous
+                        avons décidé de sauter le pas et d'unir nos vies entourés des personnes qui nous sont les plus
+                        chères.
+                    </p>
+                    <p>
+                        Nous sommes immensément heureux de vous inviter à célébrer ce moment magique avec nous au cœur
+                        des montagnes grenobloises. Votre présence sera notre plus beau cadeau.
+                    </p>
+                    <div class="pt-4 font-serif text-2xl text-gold-600 italic">
+                        Emma &amp; Pa Omar
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: PROGRAMME DE LA JOURNÉE -->
+    <section id="programme" class="py-20 sm:py-28 px-4 bg-sky-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16 space-y-3">
+                <span class="text-gold-600 font-serif italic text-xl">Le 23 Janvier 2027</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-sky-800">Programme de la Journée</h2>
+                <div class="w-12 h-0.5 bg-gold-500 mx-auto"></div>
+            </div>
+
+            <!-- TIMELINE -->
+            <div class="relative border-l-2 border-gold-500/40 ml-4 sm:ml-32 space-y-12">
+
+                <!-- Event 1 -->
+                <div class="relative pl-8 sm:pl-12">
+                    <div
+                        class="absolute -left-[17px] top-1 bg-cream-50 border-4 border-gold-500 w-8 h-8 rounded-full flex items-center justify-center text-sky-800 text-xs">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <div class="sm:absolute sm:-left-32 sm:top-1 sm:text-right w-24 mb-1 sm:mb-0">
+                        <span class="font-serif text-xl font-semibold text-gold-600">15:00</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-cream-200">
+                        <h3 class="font-serif text-2xl text-sky-800 font-semibold mb-2">Cérémonie Civile</h3>
+                        <p class="text-sm text-gray-600 mb-2"><i
+                                class="fa-solid fa-location-dot text-gold-500 mr-1"></i> Hôtel de Ville, Saint Martin
+                            d'Héres</p>
+                        <p class="text-gray-700 font-light text-sm">Rassemblement sur le parvis dès 14h45 pour le
+                            premier "Oui".</p>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="relative pl-8 sm:pl-12">
+                    <div
+                        class="absolute -left-[17px] top-1 bg-cream-50 border-4 border-gold-500 w-8 h-8 rounded-full flex items-center justify-center text-sky-800 text-xs">
+                        <i class="fa-solid fa-heart text-gold-600"></i>
+                    </div>
+                    <div class="sm:absolute sm:-left-32 sm:top-1 sm:text-right w-24 mb-1 sm:mb-0">
+                        <span class="font-serif text-xl font-semibold text-gold-600">15:20</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-cream-200">
+                        <h3 class="font-serif text-2xl text-sky-800 font-semibold mb-2">Séance photo collectif devant la
+                            Mairie</h3>
+                        <p class="text-sm text-gray-600 mb-2"><i
+                                class="fa-solid fa-location-dot text-gold-500 mr-1"></i>Hôtel de Ville, Saint Martin
+                            d'Héres</p>
+                        <p class="text-gray-700 font-light text-sm">Une séance de photo en plein air devant l'hôtel de
+                            ville.</p>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="relative pl-8 sm:pl-12">
+                    <div
+                        class="absolute -left-[17px] top-1 bg-cream-50 border-4 border-gold-500 w-8 h-8 rounded-full flex items-center justify-center text-sky-800 text-xs">
+                        <i class="fa-solid fa-wine-glass"></i>
+                    </div>
+                    <div class="sm:absolute sm:-left-32 sm:top-1 sm:text-right w-24 mb-1 sm:mb-0">
+                        <span class="font-serif text-xl font-semibold text-gold-600">16:00</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-cream-200">
+                        <h3 class="font-serif text-2xl text-sky-800 font-semibold mb-2">Vin d'Honneur
+                        </h3>
+                        <p class="text-sm text-gray-600 mb-2"><i
+                                class="fa-solid fa-location-dot text-gold-500 mr-1"></i> Gymnase le Cube 170 le Clot,
+                            38190 BERNIN</p>
+                        <p class="text-gray-700 font-light text-sm">Rafraîchissements et photos de groupe.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: INFORMATIONS PRATIQUES & HÉBERGEMENTS -->
+    <section id="infos" class="py-20 sm:py-28 px-4 bg-cream-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 space-y-3">
+                <span class="text-gold-600 font-serif italic text-xl">Tout ce qu'il faut savoir</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-sky-800">Informations Pratiques</h2>
+                <div class="w-12 h-0.5 bg-gold-500 mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Lieu & Carte -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-sm border border-cream-200 text-center flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-14 h-14 bg-sky-50 text-sky-700 rounded-full flex items-center justify-center mx-auto mb-6 text-xl">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-sky-800 font-semibold mb-3">La Mairie</h3>
+                        <p class="text-gray-600 text-sm mb-3 leading-relaxed">
+                            111 avenue Ambroise Croizat<br>
+                            38400 Saint-Martin-d’Hères
+                        </p>
+                        <p class="text-sky-700 bg-sky-50 px-3 py-2 rounded-lg text-xs font-medium mb-4">
+                            <i class="fa-solid fa-circle-info mr-1 text-gold-500"></i>
+                            Entrée de la salle à l’arrière de la mairie, côté Neyrpic (à côté du parking).
+                        </p>
+                    </div>
+                    <a href="https://maps.app.goo.gl/Vb2uif4iTLFVK3h69" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center text-gold-600 font-semibold text-xs tracking-widest uppercase hover:underline mt-4">
+                        Ouvrir sur Google Maps <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Dress Code & Recommandations -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-sm border border-cream-200 text-center flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-14 h-14 bg-sky-50 text-sky-700 rounded-full flex items-center justify-center mx-auto mb-6 text-xl">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-sky-800 font-semibold mb-3">Dress Code</h3>
+                        <p class="text-gray-600 text-sm mb-4 leading-relaxed">
+                            <strong class="font-medium text-charcoal">Tenue libre</strong><br>
+                            L'essentiel est d'être à l'aise : venez comme vous êtes, avec votre plus beau sourire (et de
+                            bonnes chaussures pour danser !).
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-sm border border-cream-200 text-center flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-14 h-14 bg-sky-50 text-sky-700 rounded-full flex items-center justify-center mx-auto mb-6 text-xl">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-sky-800 font-semibold mb-3">La Salle</h3>
+                        <p class="text-gray-600 text-sm mb-4 leading-relaxed">
+                            Gymnase le Cube, 170 Le Clot <br>
+                            38190 BERNIN
+                        </p>
+                    </div>
+                    <a href="https://maps.app.goo.gl/ruA2ftf2E11PWoU38" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center text-gold-600 font-semibold text-xs tracking-widest uppercase hover:underline mt-4">
+                        Ouvrir sur Google Maps <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 bg-white p-6 rounded-2xl shadow-sm border border-gold-400/50 text-center max-w-3xl mx-auto">
+            <div class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-sky-50 text-gold-600 mb-3">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <h3 class="font-serif text-xl text-sky-800 font-semibold mb-2">Consigne importante</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+                Pour la sécurité de tous et le respect du règlement des lieux, l’usage de <strong
+                    class="text-charcoal font-medium">pétards, mortiers et feux d’artifice, et des chants à connotation religieuse</strong> est strictement
+                interdit autour de la mairie ainsi que dans la salle. Merci de votre compréhension !
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 5: FORMULAIRE RSVP -->
+    <section id="rsvp" class="py-20 sm:py-28 px-4 bg-sky-800 text-white relative">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12 space-y-3">
+                <span class="text-gold-400 font-serif italic text-xl">Réponse souhaitée avant le 31 Décembre 2027</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white">Confirmation de Présence</h2>
+                <div class="w-12 h-0.5 bg-gold-400 mx-auto"></div>
+            </div>
+
+            <div class="bg-white text-charcoal rounded-2xl p-6 sm:p-10 shadow-2xl">
+                <!-- Intégration Formspree -->
+                <form id="rsvp-form" action="https://formspree.io/f/meaapzgd" method="POST" class="space-y-6">
+
+                    <!-- Nom et Prénom -->
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="nom"
+                                class="block text-xs font-semibold uppercase tracking-wider text-sky-800 mb-2">Votre Nom
+                                *</label>
+                            <input type="text" id="nom" name="nom" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-sky-500 focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label for="prenom"
+                                class="block text-xs font-semibold uppercase tracking-wider text-sky-800 mb-2">Votre
+                                Prénom *</label>
+                            <input type="text" id="prenom" name="prenom" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-sky-500 focus:outline-none transition">
+                        </div>
+                    </div>
+
+                    <!-- email -->
+                    <div>
+                        <label for="email"
+                            class="block text-xs font-semibold uppercase tracking-wider text-sky-800 mb-2">Adresse Email
+                            *</label>
+                        <input type="email" id="email" name="email" required
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-sky-500 focus:outline-none transition">
+                    </div>
+
+                    <!-- Présence -->
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-sky-800 mb-2">Serez-vous
+                            parmi nous ? *</label>
+                        <div class="grid grid-cols-2 gap-4">
+                            <label
+                                class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-sky-50 transition border-gray-300">
+                                <input type="radio" name="presence" value="Oui, avec grand plaisir !" checked
+                                    class="text-sky-600 focus:ring-sky-500">
+                                <span class="ml-3 font-medium text-sm">Oui, avec grand plaisir ! 🎉</span>
+                            </label>
+                            <label
+                                class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-sky-50 transition border-gray-300">
+                                <input type="radio" name="presence" value="Malheureusement non"
+                                    class="text-sky-600 focus:ring-sky-500">
+                                <span class="ml-3 font-medium text-sm">Malheureusement non 😢</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Détails Présence (Déroulant optionnel) -->
+                    <div id="details-presence" class="space-y-6">
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="adultes"
+                                    class="block text-xs font-semibold uppercase tracking-wider text-sky-800 mb-2">Nombre
+                                    d'adultes</label>
+                                <select id="adultes" name="adultes"
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-sky-500 focus:outline-none">
+                                    <option value="1">1 Personne</option>
+                                    <option value="2">2 Personnes</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="enfants"
+                                    class="block text-xs font-semibold uppercase tracking-wider text-sky-800 mb-2">Nombre
+                                    d'enfants</label>
+                                <select id="enfants" name="enfants"
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-sky-500 focus:outline-none">
+                                    <option value="0">Aucun</option>
+                                    <option value="1">1 Enfant</option>
+                                    <option value="2">2 Enfants</option>
+                                    <option value="3">3 Enfants</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label
+                                class="block text-xs font-semibold uppercase tracking-wider text-sky-800 mb-2">Moments
+                                de présence</label>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" id="ceremonie" name="ceremonie" value="Oui" checked
+                                        class="rounded text-sky-600 focus:ring-sky-500">
+                                    <span class="ml-2 text-sm">Cérémonie</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" id="vindhonneur" name="vindhonneur" value="Oui" checked
+                                        class="rounded text-sky-600 focus:ring-sky-500">
+                                    <span class="ml-2 text-sm">Vin d'Honneur</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Message aux mariés -->
+                    <div>
+                        <label for="message"
+                            class="block text-xs font-semibold uppercase tracking-wider text-sky-800 mb-2">Un petit mot
+                            pour les mariés</label>
+                        <textarea id="message" name="message" rows="3" placeholder="Votre message..."
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-sky-500 focus:outline-none transition"></textarea>
+                    </div>
+
+                    <!-- Bouton envoi -->
+                    <button type="submit" id="submit-btn"
+                        class="w-full bg-gold-500 hover:bg-gold-600 text-charcoal font-semibold uppercase tracking-widest text-xs py-4 px-8 rounded-lg transition transform active:scale-95 shadow-lg">
+                        Envoyer ma réponse
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: LISTE DE MARIAGE / CAGNOTTE -->
+    <section id="cagnotte" class="py-20 sm:py-28 px-4 bg-cream-50">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <div class="space-y-3">
+                <span class="text-gold-600 font-serif italic text-xl">Voyage de Noces</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-sky-800">Liste de Mariage &amp; Cagnotte
+                </h2>
+                <div class="w-12 h-0.5 bg-gold-500 mx-auto"></div>
+            </div>
+
+            <p class="text-gray-600 max-w-2xl mx-auto leading-relaxed font-light">
+                Votre présence à nos côtés pour célébrer notre union est le plus beau des cadeaux. Si toutefois vous
+                souhaitez contribuer à notre voyage de noces de rêve au Japon, une cagnotte en ligne est mise à
+                votre disposition.
+            </p>
+
+            <div class="pt-4">
+                <a href="https://www.onparticipe.fr/c/lImPuReJ" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center bg-sky-700 hover:bg-sky-800 text-white font-semibold uppercase tracking-widest text-xs py-4 px-8 rounded-full transition transform hover:scale-105 shadow-md">
+                    <i class="fa-solid fa-gift mr-3 text-gold-400"></i> Participer à la cagnotte en ligne
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-charcoal text-cream-100 py-12 px-4 text-center border-t border-gray-800">
+        <div class="max-w-4xl mx-auto space-y-6">
+            <div class="font-serif text-3xl font-semibold tracking-wider text-gold-400">
+                Emma &amp; Pa Omar
+            </div>
+            <p class="text-xs uppercase tracking-widest text-gray-400">
+                Hâte de vous retrouver le 23 Janvier 2027
+            </p>
+            <div class="text-xs text-gray-500 pt-6">
+                Pour toute question : <a href="mailto:paomar8@gmail.com"
+                    class="text-gold-400 hover:underline">paomar8@gmail.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE CONFIRMATION RSVP -->
+    <div id="modal-confirmation"
+        class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-2xl max-w-md w-full p-8 text-center space-y-6 shadow-2xl">
+            <div
+                class="w-16 h-16 bg-sky-100 text-sky-700 rounded-full flex items-center justify-center mx-auto text-2xl">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="font-serif text-3xl text-sky-800 font-semibold">Merci beaucoup !</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+                Votre réponse a bien été enregistrée. Nous avons vraiment hâte de célébrer ce moment magique avec vous !
+            </p>
+            <button id="close-modal"
+                class="bg-gold-500 hover:bg-gold-600 text-charcoal uppercase tracking-widest text-xs font-semibold py-3 px-6 rounded-lg transition w-full">
+                Fermer
+            </button>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // 1. Navigation Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Compte à rebours dynamique
+        const weddingDate = new Date(2027, 0, 23, 14, 0, 0).getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const difference = weddingDate - now;
+
+            if (difference > 0) {
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = String(days).padStart(2, '0');
+                document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+                document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+                document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+            } else {
+                document.getElementById('days').innerText = "00";
+                document.getElementById('hours').innerText = "00";
+                document.getElementById('minutes').innerText = "00";
+                document.getElementById('seconds').innerText = "00";
+            }
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // 3. Formulaire RSVP (Envoi simultané Formspree + Google Sheets)
+        const GOOGLE_SCRIPT_URL1 = "https://script.google.com/macros/s/AKfycbzt8ZuxTp2AcpN8HNkOdAlz_uO4AOrpi7Ty1yldxIzNi5DUD4U8unB3vzxQt6-tU3o-/exec";
+        const GOOGLE_SCRIPT_URL2 = "https://script.google.com/macros/s/AKfycbwwjlGNyscqXM56Q42WdgSkOCgcWOdLhIiNUuswasT7iWCv-mlpcQqqSCy5wklVhCWO/exec";
+
+        const rsvpForm = document.getElementById('rsvp-form');
+        const presenceRadios = document.getElementsByName('presence');
+        const detailsPresence = document.getElementById('details-presence');
+        const modalConfirmation = document.getElementById('modal-confirmation');
+        const closeModalBtn = document.getElementById('close-modal');
+        const submitBtn = document.getElementById('submit-btn');
+
+        presenceRadios.forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                if (e.target.value.includes('Malheureusement')) {
+                    detailsPresence.classList.add('hidden');
+                } else {
+                    detailsPresence.classList.remove('hidden');
+                }
+            });
+        });
+
+        rsvpForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const originalText = submitBtn.innerText;
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Envoi en cours...";
+
+            const formData = new FormData(rsvpForm);
+
+            try {
+                const requests = [
+                    fetch(rsvpForm.action, {
+                        method: 'POST',
+                        body: formData,
+                        headers: { 'Accept': 'application/json' }
+                    })
+                ];
+
+                if (GOOGLE_SCRIPT_URL1 && GOOGLE_SCRIPT_URL1.startsWith("http")) {
+                    requests.push(
+                        fetch(GOOGLE_SCRIPT_URL1, {
+                            method: 'POST',
+                            body: formData,
+                            mode: 'no-cors'
+                        })
+                    );
+                }
+
+                if (GOOGLE_SCRIPT_URL2 && GOOGLE_SCRIPT_URL2.startsWith("http")) {
+                    requests.push(
+                        fetch(GOOGLE_SCRIPT_URL2, {
+                            method: 'POST',
+                            body: formData,
+                            mode: 'no-cors'
+                        })
+                    );
+                }
+
+                const [formspreeRes] = await Promise.all(requests);
+
+                if (formspreeRes.ok) {
+                    modalConfirmation.classList.remove('hidden');
+                    rsvpForm.reset();
+                    detailsPresence.classList.remove('hidden');
+                } else {
+                    alert("Une erreur est survenue lors de l'envoi. Veuillez réessayer.");
+                }
+            } catch (error) {
+                alert("Erreur de connexion. Veuillez vérifier votre réseau.");
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = originalText;
+            }
+        });
+
+        closeModalBtn.addEventListener('click', () => {
+            modalConfirmation.classList.add('hidden');
+        });
+
+        // 4. Animation au scroll de la navbar
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+
+</html>
